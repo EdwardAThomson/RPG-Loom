@@ -240,7 +240,7 @@ function AppContent() {
         <footer className="hud-footer">
           &copy; 2026 Edward Thomson (<a href="https://octonion.io/" target="_blank" rel="noopener noreferrer">Octonion Games</a>)
           {' · '}
-          <a href="https://octonion.io/newsletter?from=rpg-loom-footer" target="_blank" rel="noopener noreferrer">Get news of new games</a>
+          <a href="https://octonion.io/newsletter?from=rpg-loom-footer" target="_blank" rel="noopener noreferrer">Sign up for news</a>
           {' · '}
           <a href="https://octonion.io/feedback?game=rpg-loom&from=rpg-loom.octonion.io&where=footer" target="_blank" rel="noopener noreferrer">Send feedback</a>
         </footer>
